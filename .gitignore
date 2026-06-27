@@ -3,8 +3,6 @@ node_modules/
 .soroban/
 *.wasm
 !contracts/zk-verifier/ultrahonk_verifier.wasm
-.env
-.env.local
 app/.next/
 circuits/*/target/
 circuits/*/proofs/
@@ -22,3 +20,13 @@ crs/
 **/.tmp*
 *.tmp
 .aider*
+
+# Playwright test artifacts
+app/playwright-report/
+app/test-results/
+app/e2e/tests/screenshot-snapshots/__diff_output__/
+**/__screenshots__/__diff_output__/
+
+*storybook.log
+storybook-static
+config.bat
